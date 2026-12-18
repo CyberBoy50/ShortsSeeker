@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "shortsseeker"
+version = "1.0.0"
+description = "Local vertical Shorts pipeline: script to plan, captions, FFmpeg render and QC. No cloud, no API keys."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+shortsseeker = "shortsseeker.__main__:main"
+[tool.setuptools]
+packages = ["shortsseeker"]

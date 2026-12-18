@@ -1,0 +1,2 @@
+"""ShortsSeeker - local vertical Shorts pipeline."""
+__version__ = "1.0.0"
